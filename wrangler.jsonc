@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "silenciumspa",
+  "compatibility_date": "2026-05-27",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "WEB SILENCIUM"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
